@@ -1,0 +1,19 @@
+{
+  "name": "slopbuster",
+  "owner": {
+    "name": "PerhapxinLab",
+    "url": "https://github.com/PerhapxinLab"
+  },
+  "metadata": {
+    "description": "SlopBuster — detect and prevent AI slop, technical debt, and architecture drift across the codebase lifecycle.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "slopbuster",
+      "source": "./",
+      "description": "Plan before you build, follow guardrails while you build, audit what you built, fix what the audit found, document it for handoff and AI replay. Skills: slopbuster-plan, slopbuster-rules, slopbuster-audit, slopbuster-fix, slopbuster-docs.",
+      "keywords": ["ai-slop", "code-review", "architecture", "audit", "remediation", "planning", "guardrails", "documentation", "reverse-engineering"]
+    }
+  ]
+}

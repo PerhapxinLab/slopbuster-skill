@@ -1,0 +1,19 @@
+{
+  "name": "slopbuster",
+  "version": "0.1.0",
+  "description": "Detect and prevent AI slop, technical debt, and architecture drift across the codebase lifecycle: plan before you build, follow guardrails while you build, audit what you built, fix what the audit found, document it for handoff and AI replay.",
+  "author": {
+    "name": "Perhapxin"
+  },
+  "keywords": [
+    "ai-slop",
+    "code-review",
+    "technical-debt",
+    "architecture",
+    "audit",
+    "planning",
+    "guardrails",
+    "documentation",
+    "reverse-engineering"
+  ]
+}
