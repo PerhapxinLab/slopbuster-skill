@@ -194,6 +194,12 @@ promoted into the repo. Tell the user the directory path when finished.
 ```json
 {
   "overall": "<one-paragraph summary of the whole system and what these docs cover>",
+  "meta": {
+    "generatedBy": "<tool + model, e.g. 'claude-code / claude-opus-4-8' — never blank>",
+    "author": "<git log -1 --format=%an>", "email": "<git log -1 --format=%ae>",
+    "commit": "<git rev-parse HEAD>", "branch": "<current branch>",
+    "generatedAt": "<ISO-8601 — date>"
+  },
   "docs": [
     { "key": "overview", "label": "Overview", "doc": "overview.md",
       "summary": "<1–2 line summary of this section>" },

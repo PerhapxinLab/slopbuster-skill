@@ -161,6 +161,12 @@ user the directory path when finished.
   "summary": "<overall status prose, a short paragraph>",
   "overviewDoc": "overview.md",
   "fixPlanDoc": "fix-plan.md",
+  "meta": {
+    "generatedBy": "<tool + model, e.g. 'claude-code / claude-opus-4-8' — never blank>",
+    "author": "<git log -1 --format=%an>", "email": "<git log -1 --format=%ae>",
+    "commit": "<git rev-parse HEAD>", "branch": "<current branch>",
+    "generatedAt": "<ISO-8601 — date>"
+  },
   "categories": [
     {
       "key": "security", "label": "Security", "grade": "D", "numeric": 58,
@@ -181,6 +187,9 @@ user the directory path when finished.
   average. `numeric` is the matching overall 0..100, capped the same way; it drives the gauge.
 - `overviewDoc` / `fixPlanDoc` — the filenames of the two whole-audit docs (`overview.md`,
   `fix-plan.md`).
+- `meta` — attribution for the report: who/what generated it (`generatedBy`, never blank) and the
+  git author/email/commit/branch/date. Powers the desktop + cloud "who ran this, on which commit"
+  detail. Same shape across all SlopBuster skills.
 - `categories[]` — **one entry per category you actually wrote** (flexible set, see above). `key`
   is a stable slug; `label` is the human title; `grade`/`numeric` (0..100) are that category's
   sub-grade; `summary` is a 1–2 line status; `doc` is the md filename for that category. Order by

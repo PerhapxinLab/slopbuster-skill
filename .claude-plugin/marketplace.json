@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "SlopBuster — detect and prevent AI slop, technical debt, and architecture drift across the codebase lifecycle.",
-    "version": "0.1.0"
+    "version": "0.1.2"
   },
   "plugins": [
     {

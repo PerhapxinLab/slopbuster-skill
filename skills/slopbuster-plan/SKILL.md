@@ -143,6 +143,12 @@ Write `plan.json` as (camelCase, no renames, no extra fields):
   "overall": "<one-paragraph summary of the opportunity + recommendation>",
   "overallGrade": "A+|A|B|C|D|F",
   "numeric": 72,
+  "meta": {
+    "generatedBy": "<tool + model, e.g. 'claude-code / claude-opus-4-8' — never blank>",
+    "author": "<git log -1 --format=%an>", "email": "<git log -1 --format=%ae>",
+    "commit": "<git rev-parse HEAD>", "branch": "<current branch>",
+    "generatedAt": "<ISO-8601 — date>"
+  },
   "scorecard": [
     { "key": "market", "label": "Market & Competition", "grade": "B", "numeric": 74, "summary": "<1-2 lines>" },
     { "key": "commercial", "label": "Commercial Viability", "grade": "B", "numeric": 70, "summary": "<1-2 lines>" },
